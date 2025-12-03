@@ -15,11 +15,10 @@
   }
 }
 
-img {
+.wrapper {
+  position: relative;
   width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  transition-duration: 1s;
+  height: 231px;
 }
 
 .person {
@@ -32,12 +31,12 @@ img {
 
   &:hover {
     background-color: #EEEEEE;
-    transform: scale(1.2);
+    transform: scale(1.1);
     border-radius: 10px;
     z-index: 1;
     
     img {
-      border-radius: 25%;
+      border-radius: 60px;
     }
     .extra {
       display: block;
@@ -45,11 +44,36 @@ img {
   }
 }
 
+.photo {
+  position: relative;
+}
+
+img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  transition-duration: 1s;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
 .name {
   color: #2F4F4F;
   font-size: 20px;
   font-weight: 700;
   margin-top: 8px;
+}
+
+.extra {
+  display: none;
+  font-weight: 400;
+  font-size: 18px;
+  margin-top: 9px;
+  margin-bottom: 16px;
 }
 
 .rank {
@@ -65,28 +89,4 @@ img {
   font-weight: 700;
   font-size: 16px;
   color: #8B0000;
-}
-
-.photo {
-  position: relative;
-}
-
-.details {
-  display: flex;
-  flex-direction: column;
-  text-align: center;
-}
-
-.extra {
-  display: none;
-  font-weight: 400;
-  font-size: 18px;
-  margin-top: 9px;
-  margin-bottom: 16px;
-}
-
-.wrapper {
-  position: relative;
-  width: 200px;
-  height: 231px;
 }
