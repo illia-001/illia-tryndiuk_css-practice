@@ -1,14 +1,16 @@
 .people {
   font-family: Arial, Helvetica, sans-serif;
-  display: grid;
   position: relative;
+
+  display: grid;
   grid-template-columns: repeat(2, 200px);
   row-gap: 40px;
   column-gap: 30px;
-  padding-inline: 55px;
-  padding-block: 30px;
   justify-items: center;
   justify-content: center;
+
+  padding-inline: 55px;
+  padding-block: 30px;
 
   @media (min-width: 1000px) {
     grid-template-columns: repeat(4, 200px);
@@ -18,7 +20,7 @@
 .wrapper {
   position: relative;
   width: 200px;
-  height: 231px;
+  min-height: 231px;
 }
 
 .person {
@@ -26,8 +28,8 @@
   left: 0;
   right: 0;
   width: 200px;
+
   transition: transform 1s;
-  transform: skew();
 
   &:hover {
     background-color: #EEEEEE;
@@ -65,25 +67,30 @@ img {
   color: #2F4F4F;
   font-size: 20px;
   font-weight: 700;
+
   margin-top: 8px;
 }
 
 .extra {
   display: none;
+
   font-weight: 400;
   font-size: 18px;
+
   margin-top: 9px;
   margin-bottom: 16px;
 }
 
 .rank {
   position: absolute;
-  background-color: #fff;
-  border-radius: 50%;
   right: 10px;
   bottom: 84px;
+
   height: 32px;
   width: 32px;
+
+  background-color: #fff;
+  border-radius: 50%;`
   text-align: center;
   line-height: 32px;
   font-weight: 700;
